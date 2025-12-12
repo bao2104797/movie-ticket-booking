@@ -1,0 +1,55 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Apr 29, 2024, 9:00:46 AM
+    Author     : nguyenbao
+*/
+
+body {
+    font-family: "Josefin Sans", sans-serif;
+}
+
+.section-main {
+    background: linear-gradient(to left, var(--color-1), var(--color-2));
+    height: 100vh;
+    padding-top: 25vh;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+.main {
+    width: 400px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #fff;
+    border-radius: 5px;
+    padding: 50px 40px;
+}
+
+.inner-content .elements .elements-input  input{
+    width: 100%;
+}
+
+.inner-content .suggest {
+    padding-top: 20px;
+    float: right;
+}
+
+.inner-content .btn-pay {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0px;
+}
+
+.inner-content .btn-pay button{
+    border: 1px solid #000;
+    border-radius: 2px;
+    background-color: #BF3131;
+}
+
+.element-title {
+    font-size: 18px;
+}

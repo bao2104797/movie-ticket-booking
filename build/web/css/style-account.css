@@ -1,0 +1,344 @@
+body {
+    font-family: var(--font-text);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Header */
+
+header {
+    width: 100%;
+    position: fixed;
+    z-index: 2;
+}
+
+.header-one {
+    background-color: var(--color-1);
+    padding-top: 10px;
+}
+
+.inner-header-one {
+    display: flex;
+    align-items: center;
+}
+
+.inner-header-one .inner-logo {
+    width: 25%;
+}
+
+.inner-header-one .inner-logo a {
+    font-size: 40px;
+    display: flex;
+    float: right;
+    margin-right: 10px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.inner-header-one .inner-logo a .logo {
+    margin-right: 10px;
+}
+
+.inner-header-one .inner-book {
+    width: 25%;
+}
+
+.inner-header-one .inner-book .btn-book {
+    padding: 5px 10px;
+    background-color: var(--color-5);
+    font-size: 15px;
+    display: flex;
+    border-radius: 5px;
+    float: right;
+    color: var(--color-1);
+    text-decoration: none;
+    margin-right: 100px;
+    border: 0px;
+}
+
+.inner-header-one .inner-search {
+    width: 25%;
+    padding-top: 10px;
+}
+
+.inner-header-one .inner-search .search-pace {
+    display: flex;
+    color: #fff;
+    float: right;
+    width: 100%;
+}
+
+.inner-header-one .inner-search .inp-search {
+    font-size: 20px;
+    width: 80%;
+}
+
+.inner-header-one .inner-search .inp-search input {
+    width: 100%;
+}
+
+.inner-header-one .inner-search .search-pace .icon-search {
+    font-size: 30px;
+    margin-left: 20px;
+    width: 20%;
+    background-color: var(--color-1);
+    color: #fff;
+    border: 0px;
+}
+
+.inner-header-one .inner-account {
+    width: 25%;
+    padding-top: 10px;
+}
+
+.inner-header-one .inner-account .btn-account {
+    float: left;
+    margin-left: 100px;
+    margin-right: 20px;
+    font-size: 40px;
+    color: #fff;
+    text-decoration: none;
+    background-color: var(--color-1);
+    border: 0px;
+}
+
+.inner-account .btn-logout {
+    float: left;
+    background-color: var(--color-1);
+    border: 0px solid var(--color-1);
+    color: #fff;
+    font-size: 40px;
+}
+
+/*  */
+
+.header-two {
+    border-top: 1px solid var(--color-3);
+    background-color: var(--color-1);
+    padding-bottom: 10px;
+    padding-top: 15px;
+}
+
+.inner-header-two {
+    display: flex;
+    justify-content: space-between;
+}
+
+.inner-header-two .box-left {
+    width: 50%;
+    color: #fff;
+}
+
+.inner-header-two .box-left .hello-user {
+    padding-left: 120px;
+}
+
+.inner-header-two .box-left .hello-user span {
+    font-size: 20px;
+}
+
+.inner-header-two .box-right {
+    display: flex;
+    width: 50%;
+    justify-content: end;
+    padding-right: 100px;
+}
+
+.inner-header-two .box-right .links a {
+    color: #fff;
+    margin-right: 20px;
+    text-decoration: none;
+}
+
+/* End Header */
+
+/* Footer */
+
+.footer {
+    background-color: var(--color-3);
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.ft-main {
+    display: flex;
+    flex-direction: column;
+}
+
+.ft-main .ft-logo a {
+    font-size: 40px;
+    display: flex;
+    float: left;
+    color: #fff;
+    text-decoration: none;
+}
+
+.ft-main .ft-socials {
+    margin-top: 20px;
+}
+
+.ft-main .ft-socials a {
+    font-size: 30px;
+    color: #fff;
+    margin-right: 10px;
+    text-decoration: none;
+}
+
+.ft-main .inner-book {
+    width: 25%;
+}
+
+.ft-main .inner-book a {
+    margin-top: 20px;
+    padding: 5px 10px;
+    width: 150px;
+    background-color: var(--color-5);
+    font-size: 15px;
+    display: flex;
+    border-radius: 5px;
+    color: var(--color-1);
+    text-decoration: none;
+}
+
+.footer .list-links table {
+    color: #fff;
+}
+
+.footer .list-links table tbody tr td {
+    padding-top: 20px;
+}
+/* End Footer */
+
+/* Section-One */
+.section-one {
+    background-color: var(--color-2);
+    padding-top: 200px;
+    padding-bottom: 200px;
+    color: #fff;
+}
+
+.section-one .tools {
+    background: linear-gradient(to left, #5F3795, #455DBD);
+    border-radius: 8px;
+    padding: 30px 20px;
+}
+
+.section-one .tools .user {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--color-4);
+}
+
+.section-one .tools .user .user-name h3{
+    margin: 0;
+}
+
+.section-one .tools .user .user-icon {
+    font-size: 60px;
+    margin-right: 10px;
+}
+
+.section-one .tools .info-user , 
+.section-one .tools .history-user{
+    margin: 20px 0px;
+    padding: 10px;
+}
+
+.section-one .tools .info-user:hover {
+    background-color: var(--color-5);
+    border-radius: 5px;
+}
+.section-one .tools .info-user:hover > a {
+    color: #fff;
+}
+.section-one .tools .history-user:hover {
+    background-color: var(--color-5);
+    border-radius: 5px;
+}
+.section-one .tools .history-user:hover > a {
+    color: #fff;
+}
+
+.section-one .tools .info-user a {
+    color: var(--color-5);
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.section-one .tools .history-user a {
+    color: var(--color-5);
+    text-decoration: none;
+    font-size: 20px;
+}
+/*  */
+
+.section-one .tool{
+    font-family: var(--font-text);
+}
+
+.section-one .content{
+    font-family: var(--font-text-2);
+}
+
+.section-one .content .title {
+    margin-bottom: 20px;
+}
+
+.section-one .infomation {
+    background-color: #fff;
+    color: #000;
+    padding: 20px 20px;
+    margin-bottom: 50px;
+}
+
+.section-one .infomation .inner-item .item-title {
+    margin-top: 20px;
+}
+
+.section-one .infomation .inner-item .item-title p {
+    margin: 0;
+}
+
+.section-one .infomation .inner-item .item-inp input {
+    width: 100%;
+}
+
+.section-one .infomation .change-info {
+    margin: 20px 0px;
+}
+
+.section-one .infomation .change-info .btn-change-info {
+    background-color: #BF3131;
+}
+
+
+
+
+.section-one .chpwd {
+    background-color: #fff;
+    color: #000;
+    padding: 20px 20px;
+}
+
+.section-one .chpwd .inner-item .item-title {
+    margin-top: 20px;
+}
+
+.section-one .chpwd .inner-item .item-title p {
+    margin: 0;
+}
+
+.section-one .chpwd .inner-item .item-inp input {
+    width: 100%;
+}
+
+.section-one .chpwd .change-password {
+    margin: 20px 0px;
+}
+
+.section-one .chpwd .change-password .btn-change-password {
+    background-color: #BF3131;
+}
+/* End Section-One */
